@@ -1,0 +1,3 @@
+# Grandma's Recipe Book for Android
+Open this directory in Android Studio (Ladybug or newer), install Android SDK 35 when prompted, and sync Gradle. Select Build > Build APK(s), or run on a connected Android phone. Debug APK output: app/build/outputs/apk/debug/app-debug.apk. For distribution, use Generate Signed Bundle / APK and retain your signing key for future updates.
+The original standalone cookbook is bundled as a local WebView asset. No network permission is requested. Favorites use WebView local storage. Printing uses Android's print service. Original photos remain viewable; browser-specific photo download links were removed. This project has not been compiled or device-tested in the authoring environment because Android SDK and Gradle are unavailable.
